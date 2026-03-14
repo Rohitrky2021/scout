@@ -1,6 +1,6 @@
 'use client'
 
-import { FiHome, FiLayers, FiSettings, FiChevronLeft, FiChevronRight, FiZap } from 'react-icons/fi'
+import { FiHome, FiLayers, FiSettings, FiChevronLeft, FiChevronRight, FiZap, FiTrendingUp } from 'react-icons/fi'
 
 interface SidebarProps {
   activeView: string
@@ -12,6 +12,7 @@ interface SidebarProps {
 const NAV_ITEMS = [
   { id: 'dashboard', label: 'Dashboard', icon: FiHome },
   { id: 'pipeline', label: 'Pipeline Runs', icon: FiLayers },
+  { id: 'ranktracking', label: 'Rank Tracking', icon: FiTrendingUp },
   { id: 'settings', label: 'Settings', icon: FiSettings },
 ]
 

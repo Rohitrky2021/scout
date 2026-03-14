@@ -8,6 +8,7 @@
       {"id": "code_generation_agent", "type": "Agent", "label": "Code Generation Agent", "nodeCategory": "agent"},
       {"id": "github_pr_agent", "type": "Agent", "label": "GitHub PR Agent", "nodeCategory": "agent"},
       {"id": "notification_agent", "type": "Agent", "label": "Notification Agent", "nodeCategory": "agent"},
+      {"id": "rank_tracking_agent", "type": "Agent", "label": "Rank Tracking Agent (Feedback Loop)", "nodeCategory": "agent"},
       {"id": "output_node", "type": "Output", "label": "Pipeline Output", "nodeCategory": "end"}
     ],
     "edges": [
@@ -17,7 +18,9 @@
       {"source": "pipeline_orchestrator", "target": "code_generation_agent"},
       {"source": "pipeline_orchestrator", "target": "github_pr_agent"},
       {"source": "github_pr_agent", "target": "notification_agent"},
-      {"source": "notification_agent", "target": "output_node"}
+      {"source": "notification_agent", "target": "rank_tracking_agent"},
+      {"source": "rank_tracking_agent", "target": "pipeline_orchestrator"},
+      {"source": "rank_tracking_agent", "target": "output_node"}
     ]
   },
   "agents": {
@@ -81,6 +84,16 @@
       "temperature": 0.2,
       "top_p": 1,
       "tools": ["SLACK_CHAT_POST_MESSAGE", "NOTION_INSERT_ROW_DATABASE", "NOTION_CREATE_NOTION_PAGE"]
+    },
+    "rank_tracking_agent": {
+      "agent_id": "69b59b96f51f867df79818fc",
+      "name": "Rank Tracking Agent",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tools": ["GOOGLESEARCHCONSOLE_SEARCH_ANALYTICS"]
     }
   }
 }

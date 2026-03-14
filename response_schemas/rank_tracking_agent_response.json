@@ -1,0 +1,140 @@
+{
+  "agent_name": "Rank Tracking Agent",
+  "agent_id": "69b59b96f51f867df79818fc",
+  "description": "Pulls Google Search Console data for published SEO pages, analyzes rank velocity and performance metrics, compares actual ranking positions against targets, and generates updated scoring weights that feed back into the next pipeline research cycle. This creates a self-improving feedback loop where the pipeline learns what works for the specific domain.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "site_url": "string",
+    "analysis_period": "string",
+    "total_pages_tracked": "number",
+    "pages_performance": [
+      {
+        "url": "string",
+        "target_keyword": "string",
+        "current_position": "number",
+        "initial_position": "number",
+        "position_change": "number",
+        "rank_velocity": "string",
+        "impressions": "number",
+        "clicks": "number",
+        "ctr": "number",
+        "days_to_top10": "number",
+        "trend": "string",
+        "status": "string"
+      }
+    ],
+    "scoring_weights": {
+      "sector_weights": [
+        {
+          "sector": "string",
+          "weight": "number",
+          "change": "number",
+          "confidence": "string",
+          "reason": "string"
+        }
+      ],
+      "topic_type_weights": [
+        {
+          "type": "string",
+          "weight": "number",
+          "change": "number",
+          "confidence": "string",
+          "reason": "string"
+        }
+      ],
+      "competition_threshold": {
+        "max_competition": "string",
+        "optimal_range": "string",
+        "confidence": "string"
+      },
+      "content_length_bonus": {
+        "optimal_words": "string",
+        "performance_multiplier": "number",
+        "confidence": "string"
+      },
+      "freshness_factor": {
+        "trending_weight": "number",
+        "evergreen_weight": "number",
+        "confidence": "string"
+      }
+    },
+    "recommendations": [
+      {
+        "action": "string",
+        "impact": "string",
+        "confidence": "string",
+        "data_points": "number"
+      }
+    ],
+    "weekly_summary": "string",
+    "next_run_adjustments": "string"
+  },
+  "example_response": {
+    "site_url": "sample string",
+    "analysis_period": "sample string",
+    "total_pages_tracked": 0,
+    "pages_performance": [
+      {
+        "url": "sample string",
+        "target_keyword": "sample string",
+        "current_position": 0,
+        "initial_position": 0,
+        "position_change": 0,
+        "rank_velocity": "sample string",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "days_to_top10": 0,
+        "trend": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "scoring_weights": {
+      "sector_weights": [
+        {
+          "sector": "sample string",
+          "weight": 0,
+          "change": 0,
+          "confidence": "sample string",
+          "reason": "sample string"
+        }
+      ],
+      "topic_type_weights": [
+        {
+          "type": "sample string",
+          "weight": 0,
+          "change": 0,
+          "confidence": "sample string",
+          "reason": "sample string"
+        }
+      ],
+      "competition_threshold": {
+        "max_competition": "sample string",
+        "optimal_range": "sample string",
+        "confidence": "sample string"
+      },
+      "content_length_bonus": {
+        "optimal_words": "sample string",
+        "performance_multiplier": 0,
+        "confidence": "sample string"
+      },
+      "freshness_factor": {
+        "trending_weight": 0,
+        "evergreen_weight": 0,
+        "confidence": "sample string"
+      }
+    },
+    "recommendations": [
+      {
+        "action": "sample string",
+        "impact": "sample string",
+        "confidence": "sample string",
+        "data_points": 0
+      }
+    ],
+    "weekly_summary": "sample string",
+    "next_run_adjustments": "sample string"
+  }
+}

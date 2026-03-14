@@ -8,7 +8,8 @@ import PipelineExecutionView from './sections/PipelineExecutionView'
 import HistoryView from './sections/HistoryView'
 import SettingsView from './sections/SettingsView'
 import RunPipelineModal from './sections/RunPipelineModal'
-import { FiZap, FiSearch, FiFileText, FiCode, FiGitPullRequest, FiBell, FiLoader } from 'react-icons/fi'
+import RankTrackingView from './sections/RankTrackingView'
+import { FiZap, FiSearch, FiFileText, FiCode, FiGitPullRequest, FiBell, FiLoader, FiTrendingUp } from 'react-icons/fi'
 
 // --- Agent IDs ---
 const AGENT_IDS = {
@@ -18,6 +19,7 @@ const AGENT_IDS = {
   CODE_GENERATION: '69b592b34360077bcc44eff8',
   GITHUB_PR: '69b592f861582de3f8913884',
   NOTIFICATION: '69b592f91966754ed93e8eca',
+  RANK_TRACKING: '69b59b96f51f867df79818fc',
 }
 
 const AGENTS_INFO = [
@@ -27,6 +29,7 @@ const AGENTS_INFO = [
   { id: AGENT_IDS.CODE_GENERATION, name: 'Code Generation', purpose: 'Generates static page code', icon: FiCode },
   { id: AGENT_IDS.GITHUB_PR, name: 'GitHub PR', purpose: 'Creates pull requests', icon: FiGitPullRequest },
   { id: AGENT_IDS.NOTIFICATION, name: 'Notifications', purpose: 'Sends Slack & Notion updates', icon: FiBell },
+  { id: AGENT_IDS.RANK_TRACKING, name: 'Rank Tracking', purpose: 'GSC feedback loop & scoring', icon: FiTrendingUp },
 ]
 
 // --- Types ---
@@ -366,6 +369,9 @@ export default function Page() {
                 </div>
               </>
             )}
+            {activeView === 'ranktracking' && (
+              <RankTrackingView sampleMode={sampleMode} />
+            )}
             {activeView === 'settings' && (
               <SettingsView
                 githubDefaults={githubDefaults}
@@ -379,7 +385,7 @@ export default function Page() {
 
             <div className="mt-8 bg-card border border-border rounded-2xl p-4 shadow-lg shadow-black/10">
               <h3 className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-3">Agents Powering This Pipeline</h3>
-              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2">
+              <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-2">
                 {AGENTS_INFO.map((agent) => {
                   const Icon = agent.icon
                   const isActive = activeAgentId === agent.id
