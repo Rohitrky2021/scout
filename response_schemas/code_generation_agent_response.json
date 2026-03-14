@@ -1,0 +1,22 @@
+{
+  "agent_name": "Code Generation Agent",
+  "agent_id": "69b592b34360077bcc44eff8",
+  "description": "Generates static page code (HTML/Next.js components) from the finalized blog content, including proper semantic HTML, structured data markup, and responsive layout.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "file_name": "string",
+    "code": "string",
+    "framework": "string",
+    "structured_data": "string",
+    "file_tree": ["string"]
+  },
+  "example_response": {
+    "file_name": "page.tsx",
+    "code": "export default function BlogPost() { ... }",
+    "framework": "Next.js 14 App Router",
+    "structured_data": "{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",...}",
+    "file_tree": ["app/blog/ai-seo-tools/page.tsx", "app/blog/ai-seo-tools/layout.tsx"]
+  }
+}

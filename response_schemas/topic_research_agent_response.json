@@ -1,0 +1,42 @@
+{
+  "agent_name": "Topic Research Agent",
+  "agent_id": "69b592b31966754ed93e8ec2",
+  "description": "Discovers trending, high-intent SEO topics and keywords based on user input seed keywords. Analyzes search volume signals, competition, and content gaps using Perplexity's built-in web search.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "topics": [
+      {
+        "topic": "string",
+        "search_volume": "string",
+        "competition": "string",
+        "content_gap": "string"
+      }
+    ],
+    "keyword_clusters": [
+      {
+        "cluster_name": "string",
+        "keywords": ["string"]
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "topics": [
+      {
+        "topic": "AI-powered SEO tools for small businesses",
+        "search_volume": "high",
+        "competition": "medium",
+        "content_gap": "Most articles focus on enterprise tools; small business angle is underserved"
+      }
+    ],
+    "keyword_clusters": [
+      {
+        "cluster_name": "AI SEO Tools",
+        "keywords": ["ai seo tool", "automated seo", "ai keyword research"]
+      }
+    ],
+    "summary": "Analysis of 8 high-intent topics related to the seed keywords with actionable recommendations."
+  }
+}

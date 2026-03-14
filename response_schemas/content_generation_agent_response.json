@@ -1,0 +1,34 @@
+{
+  "agent_name": "Content Generation Agent",
+  "agent_id": "69b592b31966754ed93e8ec4",
+  "description": "Produces SEO-optimized long-form blog content including title, meta description, headers, body, internal linking suggestions, and schema markup recommendations based on research output.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "title": "string",
+    "meta_description": "string",
+    "blog_content": "string",
+    "headers": ["string"],
+    "internal_links": [
+      {
+        "anchor_text": "string",
+        "suggested_url": "string"
+      }
+    ],
+    "schema_markup": "string"
+  },
+  "example_response": {
+    "title": "10 AI-Powered SEO Tools Every Small Business Needs in 2026",
+    "meta_description": "Discover the best AI SEO tools for small businesses. Boost rankings with automated keyword research, content optimization, and more.",
+    "blog_content": "Full blog post content (1500-2500 words)...",
+    "headers": ["Why AI SEO Tools Matter for Small Businesses", "Top 10 AI SEO Tools", "How to Choose the Right Tool"],
+    "internal_links": [
+      {
+        "anchor_text": "keyword research guide",
+        "suggested_url": "/blog/keyword-research-guide"
+      }
+    ],
+    "schema_markup": "{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",...}"
+  }
+}

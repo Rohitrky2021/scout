@@ -1,0 +1,24 @@
+{
+  "agent_name": "GitHub PR Agent",
+  "agent_id": "69b592f861582de3f8913884",
+  "description": "Creates a GitHub pull request with the generated code files, proper branch naming, commit messages, and PR description summarizing the SEO content being added.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "pr_url": "string",
+    "branch_name": "string",
+    "pr_number": "string",
+    "pr_title": "string",
+    "pr_status": "string",
+    "commit_sha": "string"
+  },
+  "example_response": {
+    "pr_url": "sample string",
+    "branch_name": "sample string",
+    "pr_number": "sample string",
+    "pr_title": "sample string",
+    "pr_status": "sample string",
+    "commit_sha": "sample string"
+  }
+}

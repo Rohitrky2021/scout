@@ -1,0 +1,22 @@
+{
+  "agent_name": "Notification Agent",
+  "agent_id": "69b592f91966754ed93e8eca",
+  "description": "Sends pipeline status updates and PR links to Slack channel and logs the content entry with metadata to a Notion database for tracking.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "slack_status": "string",
+    "slack_channel": "string",
+    "notion_status": "string",
+    "notion_page_url": "string",
+    "notification_summary": "string"
+  },
+  "example_response": {
+    "slack_status": "sample string",
+    "slack_channel": "sample string",
+    "notion_status": "sample string",
+    "notion_page_url": "sample string",
+    "notification_summary": "sample string"
+  }
+}

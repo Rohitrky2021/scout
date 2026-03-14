@@ -1,0 +1,22 @@
+{
+  "agents": {
+    "Pipeline Orchestrator": "69b592dd1966754ed93e8ec8",
+    "Topic Research Agent": "69b592b31966754ed93e8ec2",
+    "Content Generation Agent": "69b592b31966754ed93e8ec4",
+    "Code Generation Agent": "69b592b34360077bcc44eff8",
+    "GitHub PR Agent": "69b592f861582de3f8913884",
+    "Notification Agent": "69b592f91966754ed93e8eca"
+  },
+  "manager_agent_id": "69b592dd1966754ed93e8ec8",
+  "sub_agent_ids": [
+    "69b592b31966754ed93e8ec2",
+    "69b592b31966754ed93e8ec4",
+    "69b592b34360077bcc44eff8"
+  ],
+  "independent_agent_ids": [
+    "69b592f861582de3f8913884",
+    "69b592f91966754ed93e8eca"
+  ],
+  "pattern": "manager-subagent + independent",
+  "total_agents": 6
+}

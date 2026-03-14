@@ -1,0 +1,100 @@
+{
+  "agent_name": "Pipeline Orchestrator",
+  "agent_id": "69b592dd1966754ed93e8ec8",
+  "description": "Coordinates the end-to-end SEO pipeline: routes topic input to research, passes findings to content generation, then to code generation. Aggregates all outputs for review.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "research": {
+      "topics": [
+        {
+          "topic": "string",
+          "search_volume": "string",
+          "competition": "string",
+          "content_gap": "string"
+        }
+      ],
+      "keyword_clusters": [
+        {
+          "cluster_name": "string",
+          "keywords": [
+            "string"
+          ]
+        }
+      ],
+      "summary": "string"
+    },
+    "content": {
+      "title": "string",
+      "meta_description": "string",
+      "blog_content": "string",
+      "headers": [
+        "string"
+      ],
+      "internal_links": [
+        {
+          "anchor_text": "string",
+          "suggested_url": "string"
+        }
+      ],
+      "schema_markup": "string"
+    },
+    "code": {
+      "file_name": "string",
+      "code": "string",
+      "framework": "string",
+      "structured_data": "string",
+      "file_tree": [
+        "string"
+      ]
+    },
+    "pipeline_status": "string"
+  },
+  "example_response": {
+    "research": {
+      "topics": [
+        {
+          "topic": "sample string",
+          "search_volume": "sample string",
+          "competition": "sample string",
+          "content_gap": "sample string"
+        }
+      ],
+      "keyword_clusters": [
+        {
+          "cluster_name": "sample string",
+          "keywords": [
+            "sample string"
+          ]
+        }
+      ],
+      "summary": "sample string"
+    },
+    "content": {
+      "title": "sample string",
+      "meta_description": "sample string",
+      "blog_content": "sample string",
+      "headers": [
+        "sample string"
+      ],
+      "internal_links": [
+        {
+          "anchor_text": "sample string",
+          "suggested_url": "sample string"
+        }
+      ],
+      "schema_markup": "sample string"
+    },
+    "code": {
+      "file_name": "sample string",
+      "code": "sample string",
+      "framework": "sample string",
+      "structured_data": "sample string",
+      "file_tree": [
+        "sample string"
+      ]
+    },
+    "pipeline_status": "sample string"
+  }
+}
